@@ -139,17 +139,8 @@
     <value>Server unreachable. Please check your internet connection.</value>
   </data>
   
-  <data name="Bir hata oluştu. Lütfen tekrar deneyin." xml:space="preserve">
-    <value>An error occurred. Please try again.</value>
-  </data>
   
-  <data name="Başarılı!" xml:space="preserve">
-    <value>Success!</value>
-  </data>
   
-  <data name="Hata!" xml:space="preserve">
-    <value>Error!</value>
-  </data>
   <data name="Lütfen KVKK metnini onaylayınız." xml:space="preserve">
     <value>Please approve the Privacy Policy text.</value>
   </data>
